@@ -100,6 +100,19 @@
       "status": "Upcoming",
       "createdAt": "2026-10-25T10:09:04.459Z",
       "id": 11
+    },
+    {
+      "title": "jhgf",
+      "destination": "Banff, Canada",
+      "category": "Cultural",
+      "startDate": "1111-11-11",
+      "endDate": "1111-11-11",
+      "budget": 2500,
+      "travelers": 1,
+      "status": "Upcoming",
+      "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1000&q=80",
+      "notes": "",
+      "id": 12
     }
   ]
 }
